@@ -203,14 +203,12 @@
 
     <script>
         if (window.lucide) lucide.createIcons();
-    </script>
-    <script>
-        if (window.lucide) lucide.createIcons();
         const numeroWA = "573106051359";
         document.querySelectorAll('a[href*="whatsapp"], a[href*="wa.me"]').forEach((boton) => {
             const textoBoton = boton.innerText.trim();
             const mensaje = encodeURIComponent("Hola Jhoan, vengo de tu web (" + textoBoton + ") y quisiera cotizar para mi negocio.");
-            boton.href = ["https:", "", "://whatsapp.com", "send"].join("/") + "?phone=" + numeroWA + "&text=" + mensaje;
+            boton.href = "https://wa.me/" + numeroWA + "?text=" + mensaje;
+
         });
     </script>
 
